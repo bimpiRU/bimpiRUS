@@ -78,7 +78,7 @@ proxy_cmd() {
 
 check_dependencies() {
     local missing=0 app
-    local common=(bash curl host timeout wafw00f whatweb)
+    local common=(bash curl host timeout wafw00f whatweb nc)
     local active=(nmap nuclei)
     for app in "${common[@]}"; do
         if command -v "$app" >/dev/null 2>&1; then log "  OK  $app"
@@ -87,7 +87,7 @@ check_dependencies() {
     if command -v proxychains4 >/dev/null 2>&1 || command -v proxychains >/dev/null 2>&1; then
         log "  OK  $(proxy_cmd)"
     else warn "нет: proxychains4/proxychains"; missing=1; fi
-    for app in subfinder msfconsole nc; do
+    for app in subfinder msfconsole; do
         if command -v "$app" >/dev/null 2>&1; then log "  OK  $app (опционально)"
         else log "  --  $app (опционально, шаг будет пропущен)"; fi
     done

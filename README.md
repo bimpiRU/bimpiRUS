@@ -58,9 +58,9 @@ bimpiRUS -sW example.com --yes
 
 ## Зависимости
 
-Обязательные: `bash`, `curl`, `host` (`dnsutils`), `timeout`, `wafw00f`, `whatweb`, `proxychains4` или `proxychains`, запущенный Tor. Для `-sW` также нужны `nmap` и `nuclei`.
+Обязательные: `bash`, `curl`, `host` (`dnsutils`), `timeout`, `wafw00f`, `whatweb`, `nc` для проверки локального Tor, `proxychains4` или `proxychains`, запущенный Tor. Для `-sW` также нужны `nmap` и `nuclei`.
 
-Опциональные: `subfinder` для расширенного поиска поддоменов, `msfconsole` для поиска модулей, `nc` для проверки локального Tor. Скрипт сообщит, чего не хватает, но ничего не установит сам.
+Опциональные: `subfinder` для расширенного поиска поддоменов и `msfconsole` для поиска модулей. Скрипт сообщит, чего не хватает, но ничего не установит сам.
 
 Для смены каталога отчётов:
 
